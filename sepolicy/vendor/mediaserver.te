@@ -1,1 +1,1 @@
-# no additional rules
+get_prop(mediaserver, vendor_default_prop)
