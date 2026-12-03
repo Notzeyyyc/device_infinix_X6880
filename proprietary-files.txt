@@ -2039,6 +2039,11 @@ vendor/lib64/vendor.mediatek.hardware.power@2.0.so
 vendor/bin/hw/mtkfusionrild
 vendor/bin/ccci_mdinit
 vendor/bin/ccci_fsd
+vendor/lib/libcustom_nvram.so
+vendor/lib/libfile_op.so
+vendor/lib/libnvram.so
+vendor/lib/libnvram_sec.so
+vendor/lib/libstorage_otp.so
 vendor/bin/ccci_rpcd
 vendor/bin/gsm0710muxd
 vendor/etc/apdb/APDB_MT6789___W2452
