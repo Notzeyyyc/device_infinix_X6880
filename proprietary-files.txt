@@ -2215,6 +2215,9 @@ vendor/lib64/vendor.trustonic.tee@1.1.so
 
 # Thermal
 vendor/bin/thermal_core
+vendor/lib/libpowerhalwrap_vendor.so
+vendor/lib64/libpowerhalwrap_vendor.so
+vendor/lib64/libmtkperf_client_vendor.so
 vendor/etc/init/init.thermal_core.rc
 vendor/etc/thermal/disable_skin_control.conf
 vendor/etc/thermal/disable_thermal.conf
